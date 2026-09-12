@@ -1,3 +1,4 @@
+# Architettura MVC
 ## Struttura
 La struttura adottata è quella del pattern Model-View-Controller, rendendo la parte grafica con JavaFX e la persistenza indipendenti.
 ## Model
@@ -13,7 +14,8 @@ I controller collegano input grafico, sessione e viste:
 * `GameSession` dipende da `SaveRepository` e `LeaderboardRepository`, non dalle  implementazioni concrete.
 ## View
 Il package `view` contiene l'interfaccia JavaFX.
-* `SceneNavigator` gestisce il passaggio tra menu, gioco, leaderboard e schermata finale. *  `GameView` compone i pannelli principali della schermata di gioco, mentre componenti come `ActionPanel`, `PlayerPanel`, `RoomPanel` e `HouseMapView` hanno responsabilità grafiche specifiche.
+* `SceneNavigator` gestisce il passaggio tra menu, gioco, leaderboard e schermata finale.
+* `GameView` compone i pannelli principali della schermata di gioco, mentre componenti come `ActionPanel`, `PlayerPanel`, `RoomPanel` e `HouseMapView` hanno responsabilità grafiche specifiche.
 
 Le **view** possono leggere oggetti del dominio per rappresentarne lo stato, ma non contengono le regole che determinano l'esito delle azioni.
 ## Flusso di esecuzione di un'azione
@@ -32,7 +34,7 @@ Le dipendenze principali sono orientate verso il dominio e verso contratti picco
 * `ShortestPathPresenceMovementStrategy` → `PathFinder`;
 * `DefaultGameEngine` → `GameAction`, `TurnProcessor`.
 
-Il ** model** contiene lo stato e le regole del gioco e non dipende né dai controller né da JavaFX.
+Il **model** contiene lo stato e le regole del gioco e non dipende né dai controller né da JavaFX.
 
 La **view** raccoglie gli input dell'utente e rappresenta lo stato corrente. Può leggere oggetti del dominio necessari alla presentazione, ma non implementa le regole che modificano lo stato del gioco.
 
