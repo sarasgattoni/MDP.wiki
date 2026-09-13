@@ -41,3 +41,23 @@ La **view** raccoglie gli input dell'utente e rappresenta lo stato corrente. Pu�
 Il **controller** svolge il ruolo di coordinamento tra i due livelli: traduce gli input della GUI in operazioni del dominio, richiede al motore di eseguirle e aggiorna successivamente la View.
 
 Questo rende sostituibili alcune tecnologie e strategie senza modificare la logica che le utilizza.
+
+## Funzionalità implementate
+Il progetto implementa le seguenti funzionalità principali:
+
+- esplorazione di una casa composta da stanze collegate;
+- movimento del giocatore tra stanze adiacenti;
+- ricerca delle stanze e distribuzione casuale dei contenuti;
+- sistema di Lucidity, Composure e Caution;
+- gestione del rumore e dell'Attention della Presence;
+- movimento della Presence tramite percorso minimo;
+- confrontation con le azioni Face Presence e Hide;
+- sistema di Memory con scelta dell'attributo da incrementare;
+- Listen con cooldown;
+- Catch Breath come recupero condizionato;
+- raccolta, piazzamento e attivazione delle decoy;
+- salvataggio e caricamento della partita;
+- leaderboard persistente;
+- caricamento della struttura della casa da JSON;
+- condizione di vittoria nella stanza finale tramite Speak Name;
+- interfaccia grafica JavaFX per tutte le funzionalità disponibili.
