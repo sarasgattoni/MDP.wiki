@@ -15,6 +15,7 @@ Il codice è contenuto nel base package `it.unicam.cs.mpgc.rpg125676`, che conti
 * `persistence` - implementazioni per salvataggi, leaderboard e caricamento della casa.
 * `view` - interfaccia JavaFX, componenti grafici, navigazione e supporto alla presentazione.
 * `App` e `Main` - punti di ingresso dell'applicazione.
+
 ## Come eseguire l'applicazione:
 Il requisito principale è Java 25; non è necessario installare manualmente JavaFX in quanto è gestito da Gradle.
 * Build: `.\gradlew build`
