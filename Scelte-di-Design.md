@@ -139,4 +139,19 @@ Questa scelta permette di distinguere la necessità applicativa dalla tecnologia
 
 Le implementazioni possono quindi essere sostituite in futuro senza modificare la logica della sessione.
 
+## Meccanismi di estensione
+
+Il progetto prevede punti di estensione specifici senza richiedere modifiche diffuse al codice esistente.
+
+- Una nuova azione può essere implementata aggiungendo una nuova `GameAction`.
+- Una nuova strategia di movimento della Presence può implementare `PresenceMovementStrategy`.
+- Un differente algoritmo di ricerca del percorso può implementare `PathFinder`.
+- Una nuova politica di Attention può implementare `AttentionPolicy`.
+- Una diversa sorgente della casa può implementare `HouseLoader`.
+- Una diversa tecnologia di salvataggio può implementare `SaveRepository`.
+- Una diversa tecnologia per la classifica può implementare `LeaderboardRepository`.
+- Nuovi contenuti ricercabili possono implementare `RoomContent`.
+
+La separazione del dominio da JavaFX permette inoltre di realizzare in futuro una diversa interfaccia utente mantenendo invariata gran parte della logica di gioco.
+
 
